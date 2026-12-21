@@ -1,7 +1,7 @@
-:HL["/_next/static/chunks/3vjvx1aro-rjf.css","style"]
+:HL["/_next/static/chunks/3_zpnbc9l6hrz.css","style"]
 :HL["/_next/static/media/PretendardVariable-s.p.0ztvx5mb7lxp4.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/chunks/1vuga9ddow01k.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"react-study","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"notes","h":96,"c":"$Q2"}]]
-0:{"b":"BtG2LsIs7WFd2CqibI6jd","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"TT8O2zK32vZB-_lxA8Kdn","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
